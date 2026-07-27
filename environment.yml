@@ -1,0 +1,12 @@
+name: zooscan-validator
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pillow
+  - pytest
+  - pip
+  - pip:
+      - PySide6>=6.7
+      - pyinstaller>=6.0
+      - -e .
