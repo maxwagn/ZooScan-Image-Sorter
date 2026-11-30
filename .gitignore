@@ -28,3 +28,7 @@ dist/
 validation.sqlite
 thumbnail_cache/
 *_validation/
+
+# macOS installers
+*.dmg
+dmg-staging/
